@@ -1,0 +1,62 @@
+/* Appliquer la police Roboto */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Barre de navigation inline */
+.navbar ul {
+  list-style-type: none;
+  background-color: #333;
+  margin: 0;
+  padding: 10px;
+  text-align: center;
+}
+
+.navbar li {
+  display: inline;
+  margin: 0 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #ff9800;
+}
+
+/* Sections */
+.section {
+  padding: 40px;
+  text-align: center;
+}
+
+/* Cartes de projet */
+.projet-card {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 60%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.projet-card:hover {
+  transform: scale(1.05);
+}
+
+/* Pied de page */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
